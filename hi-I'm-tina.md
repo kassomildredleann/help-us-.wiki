@@ -1,0 +1,1 @@
+Important if you do listen to jazz there are dangerous consequences got it in her already herald is jazz the demon Konnie is going to die because of it his name was herold heroldson Justin beiber is an archon jazz is his real profession king kasso is pissed at the fake kasso he is impersonating me my name is Gary lawyers I was never murdered by kasso understand it good that's it
